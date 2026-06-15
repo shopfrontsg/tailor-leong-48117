@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailor Leong – Expert Tailoring Services in Singapore</title>
+  <meta name="description" content="Tailor Leong offers expert tailoring and alteration services in Bukit Batok, Singapore. Visit us for custom-made garments and professional fitting.">
+  <meta property="og:title" content="Tailor Leong – Expert Tailoring Services">
+  <meta property="og:description" content="Custom tailoring and alterations in Bukit Batok, Singapore. Quality craftsmanship you can trust.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧵</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #1a2744;
+      --navy-light: #253460;
+      --cream: #f9f5ee;
+      --cream-dark: #ede8dc;
+      --gold: #b8963e;
+      --gold-light: #d4af6a;
+      --text-dark: #1a1a1a;
+      --text-mid: #3d3d3d;
+      --text-muted: #6b6b6b;
+      --white: #ffffff;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      font-size: 17px;
+      color: var(--text-dark);
+      background-color: var(--cream);
+      line-height: 1.7;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 999;
+      background: rgba(26, 39, 68, 0.97);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+    }
+
+    nav .nav-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      color: var(--gold-light);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+
+    nav .nav-links {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+    }
+
+    nav .nav-links a {
+      color: #cdd5e8;
+      text-decoration: none;
+      font-size: 0.88rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: 700;
+      transition: color 0.2s;
+    }
+
+    nav .nav-links a:hover { color: var(--gold-light); }
+
+    @media (max-width: 600px) {
+      nav .nav-links { display: none; }
+    }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      background: linear-gradient(145deg, var(--navy) 0%, var(--navy-light) 60%, #2e3f6e 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 24px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(184,150,62,0.12) 0%, transparent 70%);
+    }
+
+    #hero::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; left: -60px;
+      width: 320px; height: 320px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(184,150,62,0.09) 0%, transparent 70%);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(184,150,62,0.2);
+      border: 1px solid rgba(184,150,62,0.5);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 700;
+      padding: 6px 18px;
+      border-radius: 40px;
+      margin-bottom: 24px;
+    }
+
+    #hero h1 {
+      font-size: clamp(2.6rem, 8vw, 5rem);
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 20px;
+      letter-spacing: 0.01em;
+    }
+
+    #hero h1 span {
+      color: var(--gold-light);
+      display: block;
+    }
+
+    .hero-tagline {
+      font-size: clamp(1rem, 3vw, 1.25rem);
+      color: #b0bcda;
+      max-width: 520px;
+      margin: 0 auto 44px;
+      font-weight: 300;
+      line-height: 1.7;
+    }
+
+    .hero-divider {
+      width: 60px;
+      height: 2px;
+      background: var(--gold);
+      margin: 0 auto 36px;
+      border-radius: 2px;
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #25D366;
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 16px 36px;
+      border-radius: 50px;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+      letter-spacing: 0.02em;
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(37,211,102,0.45);
+    }
+
+    .btn-whatsapp i { font-size: 1.2rem; }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: rgba(255,255,255,0.35);
+      font-size: 1.4rem;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* ── SECTION COMMON ── */
+    section { padding: 80px 24px; }
+
+    .section-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 5vw, 2.6rem);
+      color: var(--navy);
+      margin-bottom: 18px;
+      line-height: 1.25;
+    }
+
+    .section-rule {
+      width: 50px;
+      height: 3px;
+      background: var(--gold);
+      border-radius: 2px;
+      margin-bottom: 32px;
+    }
+
+    /* ── ABOUT ── */
+    #about {
+      background: var(--white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 700px) {
+      .about-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+      }
+    }
+
+    .about-text p {
+      color: var(--text-mid);
+      margin-bottom: 16px;
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .stat-card {
+      background: var(--cream);
+      border: 1px solid var(--cream-dark);
+      border-radius: 14px;
+      padding: 24px 20px;
+      text-align: center;
+    }
+
+    .stat-card .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--navy);
+      font-weight: 700;
+      display: block;
+    }
+
+    .stat-card .stat-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* ── SERVICES ── */
+    #services {
+      background: var(--cream);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 500px) {
+      .services-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (min-width: 760px) {
+      .services-grid { grid-template-columns: 1fr 1fr 1fr; }
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--cream-dark);
+      border-radius: 16px;
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      transition: box-shadow 0.25s, transform 0.25s;
+    }
+
+    .service-card:hover {
+      box-shadow: 0 8px 32px rgba(26,39,68,0.10);
+      transform: translateY(-3px);
+    }
+
+    .service-icon {
+      width: 48px; height: 48px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-light);
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--navy);
+    }
+
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Default services when none provided */
+    .default-services-note {
+      color: var(--text-muted);
+      font-style: italic;
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+
+    /* ── HOURS ── */
+    #hours {
+      background: var(--navy);
+    }
+
+    #hours .section-title { color: var(--white); }
+    #hours .section-label { color: var(--gold-light); }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .hours-table tr:last-child { border-bottom: none; }
+
+    .hours-table td {
+      padding: 14px 8px;
+      font-size: 1rem;
+      color: #c8d0e4;
+    }
+
+    .hours-table td:first-child {
+      font-weight: 700;
+      color: var(--white);
+      width: 48%;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+    }
+
+    .badge-open {
+      display: inline-block;
+      background: rgba(37,211,102,0.18);
+      color: #5de886;
+      border: 1px solid rgba(37,211,102,0.3);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 2px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      margin-right: 8px;
+    }
+
+    .badge-closed {
+      display: inline-block;
+      background: rgba(255,90,90,0.15);
+      color: #ff8a8a;
+      border: 1px solid rgba(255,90,90,0.25);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 2px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+    }
+
+    .hours-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      padding: 12px 24px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* ── LOCATION ── */
+    #location {
+      background: var(--white);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+
+    @media (min-width: 700px) {
+      .location-grid { grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+    }
+
+    .location-info {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .loc-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .loc-icon {
+      width: 44px; height: 44px;
+      background: var(--cream);
+      border: 1px solid var(--cream-dark);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      font-size: 1rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .loc-text strong {
+      display: block;
+      color: var(--navy);
+      font-weight: 700;
+      margin-bottom: 2px;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .loc-text span {
+      color: var(--text-mid);
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .map-container {
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 6px 30px rgba(26,39,68,0.12);
+      border: 1px solid var(--cream-dark);
+    }
+
+    .map-container iframe {
+      display: block;
+      width: 100%;
+      height: 280px;
+      border: none;
+    }
+
+    @media (min-width: 700px) {
+      .map-container iframe { height: 340px; }
+    }
+
+    /* ── CONTACT ── */
+    #contact {
+      background: var(--cream);
+      text-align: center;
+    }
+
+    .contact-card {
+      background: var(--white);
+      border: 1px solid var(--cream-dark);
+      border-radius: 24px;
+      padding: 52px 32px;
+      max-width: 560px;
+      margin: 0 auto;
+      box-shadow: 0 4px 24px rgba(26,39,68,0.07);
+    }
+
+    .contact-card .contact-icon {
+      width: 70px; height: 70px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      color: var(--gold-light);
+      font-size: 1.8rem;
+    }
+
+    .contact-card h3 {
+      font-size: 1.6rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      font-size: 1rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 14px 32px;
+      border-radius: 50px;
+      border: 2px solid var(--navy);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .btn-phone:hover {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: #8a96b4;
+      text-align: center;
+      padding: 36px 24px;
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+
+    footer .footer-brand {
+      font-family: 'Playfair Display', serif;
+      color: var(--gold-light);
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    footer a {
+      color: var(--gold-light);
+      text-decoration: none;
+    }
+
+    footer .footer-shopfront {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      color: #5a6480;
+    }
+
+    /* ── SCROLLBAR ── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--cream); }
+    ::-webkit-scrollbar-thumb { background: var(--navy-light); border-radius: 3px; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-brand">Tailor Leong</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <span class="hero-badge">✦ Bukit Batok, Singapore</span>
+    <h1>Tailor <span>Leong</span></h1>
+    <div class="hero-divider"></div>
+    <p class="hero-tagline">Where every stitch tells a story. Expert tailoring and alterations crafted with precision, care, and decades of experience.</p>
+    <a href="https://wa.me/6591281003" target="_blank" rel="noopener" class="btn-whatsapp">
+      <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+    </a>
+    <div class="hero-scroll"><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title">Craftsmanship You Can Trust</h2>
+          <div class="section-rule"></div>
+          <p>At Tailor Leong, we believe that clothing is more than fabric — it's an expression of who you are. With meticulous attention to detail and a deep passion for the craft, we bring your vision to life through every seam and stitch.</p>
+          <p>Located in the heart of Bukit Batok, we proudly serve our community with personalised tailoring and alteration services. Whether it's a bespoke suit, a special occasion dress, or a simple hemming job, no task is too small or too grand for us.</p>
+          <p>Come in, tell us your story, and let us dress you perfectly.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num">20+</span>
+            <span class="stat-label">Years of Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">7</span>
+            <span class="stat-label">Days a Week</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Custom Fit</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">❤️</span>
+            <span class="stat-label">Made with Care</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section-inner">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Our Services</h2>
+      <div class="section-rule"></div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-ruler-combined"></i></div>
+          <h3>Bespoke Tailoring</h3>
+          <p>Custom-made suits, shirts, trousers, and more — cut and sewn precisely to your measurements.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-scissors"></i></div>
+          <h3>Alterations & Repairs</h3>
+          <p>Hemming, resizing, zipper replacements, and garment repairs done with care and expertise.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-star"></i></div>
+          <h3>Occasion Wear</h3>
+          <p>Traditional wear, wedding attire, and formal dress tailoring for your most important moments.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-tshirt"></i></div>
+          <h3>Uniform Tailoring</h3>
+          <p>Corporate and school uniforms tailored to fit comfortably and look sharp every day.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-magic"></i></div>
+          <h3>Dress Modifications</h3>
+          <p>Transform existing garments — taking in, letting out, reshaping, and reimagining your wardrobe.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-comments"></i></div>
+          <h3>Free Consultation</h3>
+          <p>Not sure what you need? Drop by or WhatsApp us — we're happy to advise at no charge.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS -->
+  <section id="hours">
+    <div class="section-inner">
+      <span class="section-label">Visit Us</span>
+      <h2 class="section-title">Opening Hours</h2>
+      <div class="section-rule" style="background: var(--gold);"></div>
+      <div class="hours-card">
+        <table class="hours-table">
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td><span class="badge-open">Open</span> 10:00 – 19:00</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td><span class="badge-open">Open</span> 10:00 – 19:00</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td><span class="badge-open">Open</span> 10:00 – 19:00</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td><span class="badge-open">Open</span> 10:00 – 19:00</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td><span class="badge-open">Open</span> 10:00 – 19:00</td>
+            </tr>
+            <tr>
+              <td>Saturday</td>
+              <td><span class="badge-open">Open</span> 10:00 – 19:00</td>
+            </tr>
+            <tr>
+              <td>Sunday</td>
+              <td><span class="badge-open">Open</span> 10:00 – 19:00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location">
+    <div class="section-inner">
+      <span class="section-label">Find Us</span>
+      <h2 class="section-title">Our Location</h2>
+      <div class="section-rule"></div>
+      <div class="location-grid">
+        <div class="location-info">
+          <div class="loc-item">
+            <div class="loc-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="loc-text">
+              <strong>Address</strong>
+              <span>21 Bukit Batok Street<br>#01-05<br>Singapore</span>
+            </div>
+          </div>
+          <div class="loc-item">
+            <div class="loc-icon"><i class="fas fa-phone"></i></div>
+            <div class="loc-text">
+              <strong>Phone</strong>
+              <span><a href="tel:+6591281003" style="color: var(--text-mid); text-decoration:none;">+65 9128 1003</a></span>
+            </div>
+          </div>
+          <div class="loc-item">
+            <div class="loc-icon"><i class="fab fa-whatsapp"></i></div>
+            <div class="loc-text">
+              <strong>WhatsApp</strong>
+              <span><a href="https://wa.me/6591281003" target="_blank" rel="noopener" style="color: #25D366; font-weight:700; text-decoration:none;">Message us now →</a></span>
+            </div>
+          </div>
+          <div class="loc-item">
+            <div class="loc-icon"><i class="fas fa-clock"></i></div>
+            <div class="loc-text">
+              <strong>Hours</strong>
+              <span>Daily: 10:00 am – 7:00 pm</span>
+            </div>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://maps.google.com/maps?q=21+Bukit+Batok+Street+01-05+Singapore&output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Tailor Leong Location Map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <span class="section-label">Get in Touch</span>
+      <h2 class="section-title" style="text-align:center;">Reach Out to Us</h2>
+      <div class="section-rule" style="margin:0 auto 36px;"></div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <i class="fas fa-needle" style="font-size:1.5rem;"></i>
+        </div>
+        <h3>We'd Love to Help You</h3>
+        <p>Have a fitting question, want to discuss a custom order, or just need a quick alteration? Reach out — we reply fast!</p>
+        <div class="contact-actions">
+          <a href="https://wa.me/6591281003" target="_blank" rel="noopener" class="btn-whatsapp" style="width:100%; justify-content:center;">
+            <i class="fab fa-whatsapp"></i> WhatsApp Us Now
+          </a>
+          <a href="tel:+6591281003" class="btn-phone" style="width:100%; justify-content:center;">
+            <i class="fas fa-phone"></i> Call +65 9128 1003
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-brand">🧵 Tailor Leong</span>
+    <p>21 Bukit Batok Street, #01-05, Singapore</p>
+    <p><a href="tel:+6591281003">+65 9128 1003</a> &nbsp;|&nbsp; <a href="https://wa.me/6591281003" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p style="margin-top: 16px; color: #6a748c; font-size: 0.85rem;">© 2026 Tailor Leong. All rights reserved. Proudly listed on <strong style="color: var(--gold-light);">ShopFront SG</strong>.</p>
+  </footer>
+
+</body>
+</html>
